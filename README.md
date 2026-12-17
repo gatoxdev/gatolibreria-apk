@@ -4,16 +4,16 @@ Canal oficial de distribución y actualizaciones de **Gato Librería** para Andr
 
 > Este repositorio únicamente aloja los instaladores oficiales (`.apk`) y sus notas de versión. El código fuente no es público.
 
-## Lanzamiento y Descarga (v1.1.0 — Build 6)
+## Lanzamiento y Descarga (v1.1.1 — Build 7)
 
 Descarga siempre la última versión oficial desde:
 - **Página oficial**: https://gatolibreria.com/app
 - **Último APK 64-bit (`arm64-v8a`, recomendado para la mayoría de dispositivos Android)**:
   `https://raw.githubusercontent.com/gatoxdev/gatolibreria-apk/main/apk/gatolibreria-arm64-v8a.apk`
-  - SHA-256: `6e1e9d65c89b3f3cf1ca48618ee80138901ce89209bb9c9e72f592efe79aa2cb`
+  - SHA-256: `9b950e4ba9a602daeb3819a176ff7f46ae39403449ac6556f47842547d777904`
 - **APK 32-bit (`armeabi-v7a`, para versión antigua de Android)**:
   `https://raw.githubusercontent.com/gatoxdev/gatolibreria-apk/main/apk/gatolibreria-armeabi-v7a.apk`
-  - SHA-256: `7fbc5a97ff71b161334d71a477eae2d011ff20476d872febaf99e885d26b46b1`
+  - SHA-256: `e215ad7c529770a46c870f6320931f715ac706be982437159a0f74d0ee826395`
 
 ## Características principales
 
